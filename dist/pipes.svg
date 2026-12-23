@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -25 250 180">
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#aac8ff"/><stop offset=".23" stop-color="#edf6ff"/><stop offset=".48" stop-color="#bad6ff"/><stop offset=".85" stop-color="#719ffb"/><stop offset="1" stop-color="#477eea"/>
+</linearGradient>
+<linearGradient id="hole" x2=".2" y2="1"><stop stop-color="#204ab1"/><stop offset="1" stop-color="#96baff"/></linearGradient>
+<g id="pipe" stroke="#5487ed" stroke-width=".8">
+<path fill="url(#metal)" d="M0 -23H125A14 23 0 0 1 125 23H0Z"/>
+<path fill="url(#metal)" d="M0 -27H25A16 27 0 0 1 25 27H0Z"/>
+<path fill="none" d="M18 -27A16 27 0 0 1 18 27M114 -23A14 23 0 0 1 114 23"/>
+<ellipse rx="16" ry="27" fill="#e1eeff"/><ellipse rx="13" ry="23" fill="url(#hole)"/>
+</g></defs>
+<path fill="#f1f6ff" d="m8 105 145-79 93 51-140 77z"/>
+<path fill="none" stroke="#c5dbff" stroke-dasharray="4 4" d="m10 89 148-80 86 47M21 117l98 37 125-69M52 32v95M207 14v106"/>
+<g transform="rotate(-26 125 75)"><use href="#pipe" x="48" y="58"/><use href="#pipe" x="87" y="100"/><use href="#pipe" x="72" y="41"/></g></svg>

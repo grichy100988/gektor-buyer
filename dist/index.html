@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявка №853933 · Гектор</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="35" height="36" viewBox="0 0 36 36" aria-hidden="true"><path fill="#235efa" d="M2 9 18 0 34 9 27 13 18 8 9 13 9 24 18 29 27 24 27 21 18 26 12 22 12 18 34 6.5V28L18 36 2 27Z"/></svg>Гектор</div>
+<span class="subtitle">Кабинет покупателя</span>
+<button id="company" aria-haspopup="dialog"></button>
+</div></header>
+<main class="wrap">
+<div class="heading"><h1>Заявка №<span id="number">853933</span></h1>
+<label class="demo"><span data-icon="settings"></span>Демо<select id="stage" aria-label="Демонстрация этапов">
+<option>Заявка принята</option><option selected>Подбор товаров</option><option>Предложение готово</option><option>Предложение принято</option></select><span data-icon="down"></span></label></div>
+<div id="summary" aria-live="polite">Загружаем заявку…</div>
+<section id="goods" hidden>
+<div class="toolbar"><h2>Состав заявки</h2><nav aria-label="Фильтр позиций"></nav>
+<label class="search"><span data-icon="search"></span><input type="search" placeholder="Поиск по товарам" aria-label="Поиск по названию или артикулу"></label></div>
+<table><thead><tr><th>№</th><th>Ваша заявка</th><th>Предложение поставщика</th><th>Кол-во</th><th>Цена за ед.</th><th>Сумма</th><th>Отгрузка</th></tr></thead><tbody></tbody></table>
+<div id="empty" hidden>Товары не найдены. <button id="reset">Сбросить фильтры</button></div>
+<div id="foot" aria-live="polite"></div>
+</section>
+</main>
+<dialog aria-labelledby="modal"><form method="dialog"><button aria-label="Закрыть">×</button></form><h2 id="modal">Покупатель и плательщик</h2><dl></dl>Учебные реквизиты. Не для реальных платежей.</dialog>
+</body></html>
